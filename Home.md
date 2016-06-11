@@ -6,7 +6,7 @@ _The project works but there are extraneous files included. These are mostly sav
 * Key Concepts
 
 ## Intro Notes
-I've completed two Pluralsight courses on D3 by Ben Sullins. I highly suggest taking the courses as all that is in this repo are pieces of my learnings - some snippets from the course as I followed along. I have a modest knowledge of Javascript, cartography, and a mixed bag of experience with all the underlying technologies used. Most importantly, I have no talent for proper communication that Teachers should have in order to impart knowledge of a subject. That's why you need to take the courses and not try to learn from me.
+[Update] Added a Sankey Diagram. I've completed two Pluralsight courses on D3 by Ben Sullins. I highly suggest taking the courses as all that is in this repo are pieces of my learnings - some snippets from the course as I followed along. I have a modest knowledge of Javascript, cartography, and a mixed bag of experience with all the underlying technologies used. Most importantly, I have no talent for proper communication that Teachers should have in order to impart knowledge of a subject. That's why you need to take the courses and not try to learn from me.
 
 ## Resources
 Initial map shapes available from [census.gov](http://www.census.gov/geo/maps-data/data/tiger.html).
